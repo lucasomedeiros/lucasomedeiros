@@ -1,16 +1,14 @@
-## Hi there 👋
+# Lucas
 
-<!--
-**lucasomedeiros/lucasomedeiros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack & Mobile Developer
 
-Here are some ideas to get you started:
+## Sobre
+Profissional com sólida formação acadêmica com graduação e especialização na área de desenvolvimento de software pela UFRN(Universidade Federal do Rio Grande Do Norte) e vários anos de atuação no mercado de trabalho.
+ 
+## Stack
+Node.js • React • Next.js • React Native
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/jetterson-lucas/)
+
